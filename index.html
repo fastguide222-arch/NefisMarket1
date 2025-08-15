@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Nefis Market — Настоящее сливочное масло по ГОСТ</title>
-  <meta name="description" content="Nefis Market — натуральное сливочное масло по ГОСТ без добавок. Прямые поставки. Доставка, гарантия возврата, честные сертификаты." />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23FFD166'/%3E%3Cpath d='M6 18c4-6 9-9 14-6 3 2 3 6 0 8-5 3-10 2-14-2z' fill='%230E0F13'/%3E%3C/svg%3E" />
+  <title>Nefis Market — Сливочное масло по ГОСТ, доставка по РФ</title>
+  <meta name="description" content="Натуральное сливочное масло по ГОСТ без добавок. Сертификаты, честные цены, быстрая доставка. Заказывайте напрямую." />
   <meta name="theme-color" content="#0E0F13" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23FFD166'/%3E%3Cpath d='M6 18c4-6 9-9 14-6 3 2 3 6 0 8-5 3-10 2-14-2z' fill='%230E0F13'/%3E%3C/svg%3E" />
+  <link rel="manifest" href="/manifest.webmanifest" />
 
   <!-- Open Graph -->
   <meta property="og:title" content="Nefis Market — сливочное масло по ГОСТ" />
@@ -16,71 +17,43 @@
 
   <style>
     :root{
-      --bg:#0E0F13;           /* глубокий тёмный фон */
-      --bg-soft:#131620;
-      --panel:#171a26;
-      --text:#F4F6FA;
-      --muted:#B7C0D1;
-      --line:#262B3A;
-      --accent:#FFD166;       /* тёплый акцент */
-      --accent-2:#F7C948;
-      --danger:#FF6B6B;
-      --success:#8CE99A;
-      --radius:14px;
-      --shadow:0 10px 30px rgba(0,0,0,.35);
+      --bg:#0E0F13; --bg-soft:#131620; --panel:#171a26; --text:#F4F6FA; --muted:#B7C0D1;
+      --line:#262B3A; --accent:#FFD166; --accent-2:#F7C948; --danger:#FF6B6B; --success:#8CE99A;
+      --radius:14px; --shadow:0 10px 30px rgba(0,0,0,.35);
     }
     *{box-sizing:border-box}
     html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif}
     a{color:inherit;text-decoration:none}
     img{max-width:100%;display:block}
     .container{width:min(1200px,92%);margin:0 auto}
-    header{
-      position:sticky;top:0;z-index:50;
-      backdrop-filter:saturate(1.1) blur(8px);
-      background:color-mix(in oklab, var(--bg) 85%, #000 15%);
-      border-bottom:1px solid var(--line);
-    }
+    .sr-only{position:absolute!important;height:1px;width:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap}
+    header{position:sticky;top:0;z-index:60;backdrop-filter:saturate(1.1) blur(8px);background:color-mix(in oklab, var(--bg) 85%, #000 15%);border-bottom:1px solid var(--line)}
     .nav{display:flex;align-items:center;gap:20px;padding:14px 0}
-    .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.2px}
     .brand .dot{width:12px;height:12px;border-radius:50%;background:var(--accent)}
     .navlinks{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap}
-    .nav a{opacity:.9}
-    .nav a:hover{opacity:1}
-    .btn,button{cursor:pointer;border:0;border-radius:12px;padding:12px 18px;font-weight:600}
-    .btn-primary{background:var(--accent);color:#111}
-    .btn-primary:hover{filter:saturate(1.1)}
-    .btn-ghost{background:transparent;border:1px solid var(--line)}
-    .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+    .nav a{opacity:.9}.nav a:hover{opacity:1}
+    .btn,button{cursor:pointer;border:0;border-radius:12px;padding:12px 18px;font-weight:700}
+    .btn-primary{background:var(--accent);color:#111}.btn-primary:hover{filter:saturate(1.1)}
+    .btn-ghost{background:transparent;border:1px solid var(--line)}.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
     .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;padding:38px 0 22px}
-    .hero-card{
-      background:linear-gradient(180deg, var(--panel), #111720);
-      border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)
-    }
+    .hero-card{background:linear-gradient(180deg, var(--panel), #111720);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
     .hero h1{font-size:38px;line-height:1.15;margin:0 0 10px;letter-spacing:.2px}
     .hero p{color:var(--muted);margin:0 0 18px}
     .badges{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 18px}
     .badge{padding:6px 10px;border-radius:20px;background:#1b2030;border:1px solid var(--line);font-size:13px;color:#D8DEEA}
-    .hero-media{
-      border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);
-      background: #0b0e15;
-    }
-    .hero-media img{height:100%;object-fit:cover}
+    .kpi{display:flex;gap:16px;flex-wrap:wrap}.kpi .k{background:#121621;border:1px solid var(--line);padding:10px 12px;border-radius:12px;color:#dfe6f3}
+    .hero-media{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#0b0e15}
     section{padding:28px 0}
     .section-h{display:flex;align-items:end;justify-content:space-between;margin-bottom:14px}
     .section-h h2{margin:0;font-size:26px}
     .controls{display:flex;gap:10px;flex-wrap:wrap}
-    select,.field,input,textarea{
-      background:#121621;border:1px solid var(--line);color:var(--text);
-      border-radius:10px;padding:10px 12px;outline:none
-    }
+    select,.field,input,textarea{background:#121621;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:10px 12px;outline:none}
     select:focus,.field:focus,textarea:focus{border-color:var(--accent)}
     .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
     @media (max-width:980px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}}
     @media (max-width:640px){.grid{grid-template-columns:1fr}}
-    .card{
-      background:linear-gradient(180deg,#121621,#0f131d);
-      border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column
-    }
+    .card{background:linear-gradient(180deg,#121621,#0f131d);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
     .card .pic{aspect-ratio:4/3;background:#0b0f18}
     .card-body{padding:14px;display:flex;flex-direction:column;gap:10px}
     .tagrow{display:flex;gap:6px;flex-wrap:wrap}
@@ -88,44 +61,62 @@
     .price{display:flex;align-items:baseline;gap:8px}
     .price b{font-size:20px;color:var(--accent)}
     .meta{font-size:13px;color:var(--muted)}
-    .cta-row{margin-top:auto;display:flex;gap:8px}
+    .panel{background:linear-gradient(180deg,#101521,#0b101a);border:1px solid var(--line);border-radius:14px;padding:16px}
     .why{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
     @media (max-width:900px){.why{grid-template-columns:repeat(2,1fr)}}
     .why .item{background:linear-gradient(180deg,#131a25,#0f131d);border:1px solid var(--line);border-radius:14px;padding:16px}
     .why .item h3{margin:4px 0 6px;font-size:16px}
     .why .item p{margin:0;color:var(--muted);font-size:14px}
-    .panel{background:linear-gradient(180deg,#101521,#0b101a);border:1px solid var(--line);border-radius:14px;padding:16px}
+    .pill{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border:1px dashed var(--line);border-radius:999px}
+    .coupon{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+    .coupon input{min-width:180px}
+    .notice{display:flex;align-items:center;gap:8px;background:#121a2a;border:1px solid var(--line);padding:8px 10px;border-radius:10px}
     .reviews .item{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:start;border-bottom:1px dashed var(--line);padding:12px 0}
     .avatar{width:64px;height:64px;border-radius:50%;background:#111;overflow:hidden;border:1px solid var(--line)}
-    .faq details{border-bottom:1px dashed var(--line);padding:10px 0}
-    .faq summary{cursor:pointer;font-weight:600}
-    .kpi{display:flex;gap:16px;flex-wrap:wrap}
-    .kpi .k{background:#121621;border:1px solid var(--line);padding:10px 12px;border-radius:12px;color:#dfe6f3}
+    .recipes .card .pic{aspect-ratio:16/9}
     footer{border-top:1px solid var(--line);padding:22px 0;color:#b9c3d8}
-    /* Modal */
-    dialog{border:1px solid var(--line);border-radius:16px;padding:0;background:linear-gradient(180deg,#121621,#0f131d);color:var(--text);max-width:min(720px,92%);box-shadow:var(--shadow)}
+    .toast{position:fixed;right:16px;bottom:16px;z-index:100;background:#121a2a;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+    /* Cart */
+    .cart{position:fixed;right:16px;top:76px;width:340px;max-height:70vh;overflow:auto;background:#0f141f;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);z-index:70;display:none}
+    .cart.open{display:block}
+    .cart-h{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line)}
+    .cart-b{padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+    .cart-item{display:grid;grid-template-columns:48px 1fr auto;gap:10px;align-items:center}
+    .qty{display:flex;align-items:center;gap:6px}
+    .qty button{width:28px;height:28px;padding:0;border-radius:8px}
+    .cart-total{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-top:1px solid var(--line);background:#121621;border-bottom-left-radius:16px;border-bottom-right-radius:16px}
+    .muted{color:#96a6c1}
+    /* Cookie */
+    .cookie{position:fixed;left:16px;bottom:16px;z-index:80;background:#121621;border:1px solid var(--line);border-radius:12px;padding:12px 14px;max-width:520px}
+    .cookie .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+    dialog{border:1px solid var(--line);border-radius:16px;padding:0;background:linear-gradient(180deg,#121621,#0f131d);color:var(--text);max-width:min(840px,92%);box-shadow:var(--shadow)}
     dialog::backdrop{background:rgba(0,0,0,.6)}
     .modal{display:grid;grid-template-columns:1fr 1fr}
     @media (max-width:720px){.modal{grid-template-columns:1fr}}
     .modal .left{padding:16px;border-right:1px solid var(--line)}
     .modal .right{padding:16px}
     .small{font-size:12px;color:var(--muted)}
-    .notice{display:flex;align-items:center;gap:8px;background:#121a2a;border:1px solid var(--line);padding:8px 10px;border-radius:10px}
-    .sr-only{position:absolute!important;height:1px;width:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap}
+    .field-error{border-color:var(--danger)!important}
   </style>
 </head>
 <body>
+<a class="sr-only" href="#catalog">Пропустить к каталогу</a>
+
 <header>
   <div class="container nav" role="navigation" aria-label="Главное меню">
     <div class="brand"><span class="dot" aria-hidden="true"></span> Nefis Market</div>
     <nav class="navlinks">
       <a href="#catalog">Каталог</a>
       <a href="#why">Почему мы</a>
+      <a href="#recipes">Рецепты</a>
       <a href="#reviews">Отзывы</a>
       <a href="#delivery">Доставка</a>
       <a href="#contacts">Контакты</a>
     </nav>
-    <button class="btn btn-primary" onclick="scrollToId('catalog')" aria-label="Перейти к каталогу">Выбрать масло</button>
+    <div style="display:flex;gap:8px;align-items:center">
+      <button id="openCart" class="btn btn-ghost" aria-label="Открыть корзину">Корзина</button>
+      <button class="btn btn-primary" onclick="scrollToId('catalog')" aria-label="Перейти к каталогу">Выбрать масло</button>
+    </div>
   </div>
 </header>
 
@@ -133,11 +124,11 @@
   <!-- HERO -->
   <section class="container hero" aria-labelledby="hero-title">
     <div class="hero-card">
-      <h1 id="hero-title">Настоящее сливочное масло по ГОСТ без добавок</h1>
+      <h1 id="hero-title">Настоящее сливочное масло по ГОСТ — без добавок</h1>
       <p>Свежие сливки, честный состав и контроль каждой партии. Заказывайте напрямую — без переплат, с быстрой доставкой.</p>
       <div class="badges">
         <span class="badge">ГОСТ</span>
-        <span class="badge">Без добавок</span>
+        <span class="badge">Без растительных жиров</span>
         <span class="badge">Проверка партий</span>
         <span class="badge">Гарантия возврата</span>
       </div>
@@ -149,6 +140,7 @@
       <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
         <button class="btn btn-primary" onclick="scrollToId('catalog')">Смотреть каталог</button>
         <button class="btn btn-ghost" onclick="scrollToId('why')">Почему мы</button>
+        <span class="pill small">Промокод: <b id="promoToday">BUTTER10</b> (-10%)</span>
       </div>
     </div>
     <div class="hero-media" aria-hidden="true">
@@ -161,19 +153,25 @@
     <div class="section-h">
       <h2 id="catalog-title">Каталог</h2>
       <div class="controls" aria-label="Фильтры и сортировка">
+        <input id="search" class="field" placeholder="Поиск: название, теги..." aria-label="Поиск по каталогу" />
         <select id="filterFat" aria-label="Фильтр по жирности">
           <option value="all">Жирность: все</option>
           <option value="72.5">Только 72.5%</option>
           <option value="82.5">Только 82.5%</option>
+          <option value="99.8">Топлёное (Гхи)</option>
         </select>
         <select id="sortPrice" aria-label="Сортировать по цене">
           <option value="none">Сортировка: нет</option>
           <option value="asc">Цена: по возрастанию</option>
           <option value="desc">Цена: по убыванию</option>
         </select>
+        <div class="coupon" aria-label="Применить купон">
+          <input id="coupon" class="field" placeholder="Купон (например, BUTTER10)" inputmode="text" />
+          <button class="btn btn-ghost" onclick="applyCoupon()">Применить</button>
+          <span id="couponMsg" class="small"></span>
+        </div>
       </div>
     </div>
-
     <div id="productGrid" class="grid" role="list"></div>
   </section>
 
@@ -183,7 +181,7 @@
     <div class="why">
       <div class="item">
         <h3>Честный состав</h3>
-        <p>Только сливки. Без растительных жиров и консервантов.</p>
+        <p>Только сливки. Без растительных жиров и консервантов. Никаких суррогатов.</p>
       </div>
       <div class="item">
         <h3>ГОСТ и тесты партий</h3>
@@ -213,35 +211,60 @@
     </div>
   </section>
 
+  <!-- RECIPES -->
+  <section id="recipes" class="container recipes" aria-labelledby="recipes-title">
+    <div class="section-h">
+      <h2 id="recipes-title">Рецепты с нашим маслом</h2>
+      <div class="controls"><span class="small">+ лайфхаки выпечки и соусов</span></div>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="pic"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=900&auto=format&fit=crop" alt="Круассаны"></div>
+        <div class="card-body">
+          <h3 style="margin:0">Слоёные круассаны 82.5%</h3>
+          <div class="meta">Высокая жирность даёт пластичность и аромат.</div>
+          <div class="cta-row"><button class="btn btn-ghost" onclick="openRecipe('croissant')">Открыть рецепт</button></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="pic"><img src="https://images.unsplash.com/photo-1541782814459-bb2af2f05b55?q=80&w=900&auto=format&fit=crop" alt="Соус голландез"></div>
+        <div class="card-body">
+          <h3 style="margin:0">Голландез на гхи</h3>
+          <div class="meta">Гхи стабилен, меньше риска расслоения.</div>
+          <div class="cta-row"><button class="btn btn-ghost" onclick="openRecipe('hollandaise')">Открыть рецепт</button></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="pic"><img src="https://images.unsplash.com/photo-1551024709-8f23befc6cf7?q=80&w=900&auto=format&fit=crop" alt="Песочное печенье"></div>
+        <div class="card-body">
+          <h3 style="margin:0">Песочное печенье 72.5%</h3>
+          <div class="meta">Баланс хрупкости и мягкости для ежедневной выпечки.</div>
+          <div class="cta-row"><button class="btn btn-ghost" onclick="openRecipe('shortbread')">Открыть рецепт</button></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <!-- REVIEWS -->
   <section id="reviews" class="container reviews">
     <div class="section-h"><h2>Отзывы клиентов</h2></div>
     <div class="panel" aria-live="polite">
       <div class="item">
         <div class="avatar"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop" alt="Фото клиента Анны"></div>
-        <div>
-          <b>Анна, Казань</b><br/>
-          «Масло 82.5% — то, что нужно для выпечки. Вкусно и без посторонних запахов.»
-        </div>
+        <div><b>Анна, Казань</b><br/>«Масло 82.5% — то, что нужно для выпечки. Вкусно и без посторонних запахов.»</div>
       </div>
       <div class="item">
         <div class="avatar"><img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?q=80&w=200&auto=format&fit=crop" alt="Фото клиента Игоря"></div>
-        <div>
-          <b>Игорь, Самара</b><br/>
-          «Доставка за два дня. Удобная упаковка, кремовая текстура — беру уже третий раз.»
-        </div>
+        <div><b>Игорь, Самара</b><br/>«Доставка за два дня. Удобная упаковка, кремовая текстура — беру уже третий раз.»</div>
       </div>
       <div class="item" style="border-bottom:0">
         <div class="avatar"><img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=200&auto=format&fit=crop" alt="Фото клиента Марии"></div>
-        <div>
-          <b>Мария, Уфа</b><br/>
-          «Хорошая цена за качество. Понравился честный состав и сертификаты на сайте.»
-        </div>
+        <div><b>Мария, Уфа</b><br/>«Хорошая цена за качество. Понравился честный состав и сертификаты на сайте.»</div>
       </div>
     </div>
   </section>
 
-  <!-- FAQ / DELIVERY -->
+  <!-- DELIVERY / FAQ -->
   <section id="delivery" class="container">
     <div class="section-h"><h2>Доставка, оплата и возврат</h2></div>
     <div class="grid">
@@ -294,9 +317,9 @@
       </div>
       <div class="panel">
         <h3 style="margin-top:0">Контакты</h3>
-        <p><b>Телефон:</b> <a href="tel:+79999999999">+7 999 999‑99‑99</a><br/>
+        <p><b>Телефон:</b> <a href="tel:+79999999999">+7 999 999-99-99</a><br/>
            <b>Email:</b> <a href="mailto:sales@nefis.market">sales@nefis.market</a><br/>
-           <b>WhatsApp:</b> +7 999 999‑99‑99</p>
+           <b>WhatsApp:</b> +7 999 999-99-99</p>
         <p class="small">Адрес (пример): Казань, ул. Примерная, 1 · Пн–Сб 10:00–19:00</p>
         <div class="notice small">Замените контакты на реальные. Добавьте карту/метку, если есть точка выдачи.</div>
       </div>
@@ -307,12 +330,31 @@
 <footer>
   <div class="container" style="display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap">
     <div>© <span id="year"></span> Nefis Market</div>
-    <div class="small">Политика конфиденциальности · Пользовательское соглашение</div>
+    <div class="small"><a href="/privacy.html">Политика конфиденциальности</a> · <a href="/terms.html">Пользовательское соглашение</a></div>
   </div>
 </footer>
 
+<!-- MINI CART -->
+<aside id="cart" class="cart" aria-live="polite" aria-label="Мини-корзина">
+  <div class="cart-h">
+    <b>Корзина</b>
+    <button class="btn btn-ghost" onclick="toggleCart(false)" aria-label="Закрыть корзину">Закрыть</button>
+  </div>
+  <div id="cartBody" class="cart-b"></div>
+  <div class="cart-total">
+    <div>
+      <div class="small muted">Товары: <span id="cartCount">0</span> шт.</div>
+      <div><b id="cartTotal">0 ₽</b> <span id="cartSavings" class="small muted"></span></div>
+    </div>
+    <div style="display:flex;gap:8px">
+      <button class="btn btn-ghost" onclick="clearCart()">Очистить</button>
+      <button class="btn btn-primary" onclick="openCheckout()">Оформить</button>
+    </div>
+  </div>
+</aside>
+
 <!-- MODAL PRODUCT -->
-<dialog id="productModal" aria-labelledby="modalTitle">
+<dialog id="productModal" aria-labelledby="modalTitle" aria-modal="true">
   <form method="dialog" class="sr-only"><button>close</button></form>
   <div class="modal">
     <div class="left">
@@ -350,6 +392,7 @@
         <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap">
           <button class="btn btn-primary" type="submit">Заказать</button>
           <button class="btn btn-ghost" type="button" onclick="document.getElementById('productModal').close()">Отмена</button>
+          <button class="btn btn-ghost" type="button" onclick="addCurrentToCart()">В корзину</button>
         </div>
         <div class="small" style="margin-top:6px">Мы свяжемся для подтверждения и выбора способа доставки.</div>
       </form>
@@ -357,82 +400,168 @@
   </div>
 </dialog>
 
-<script>
-  const currency = val => new Intl.NumberFormat('ru-RU',{style:'currency',currency:'RUB',maximumFractionDigits:0}).format(val);
+<!-- MODAL CHECKOUT -->
+<dialog id="checkoutModal" aria-labelledby="checkoutTitle" aria-modal="true">
+  <form method="dialog" class="sr-only"><button>close</button></form>
+  <div class="modal">
+    <div class="left">
+      <h3 id="checkoutTitle" style="margin:16px">Оформление заказа</h3>
+      <div id="checkoutItems" style="padding:0 16px 16px;display:flex;flex-direction:column;gap:10px;max-height:60vh;overflow:auto"></div>
+      <div style="padding:0 16px 16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <div class="small muted">Итого</div>
+          <div><b id="checkoutTotal">0 ₽</b> <span id="checkoutSavings" class="small muted"></span></div>
+        </div>
+        <div>
+          <button type="button" class="btn btn-ghost" onclick="toggleCart(true);document.getElementById('checkoutModal').close()">Назад</button>
+        </div>
+      </div>
+    </div>
+    <div class="right">
+      <form id="checkoutForm" onsubmit="return submitCheckout(event)">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+          <div>
+            <label class="small" for="cName">Имя</label>
+            <input id="cName" class="field" required autocomplete="name" placeholder="Имя">
+          </div>
+          <div>
+            <label class="small" for="cPhone">Телефон</label>
+            <input id="cPhone" class="field" required autocomplete="tel" inputmode="tel" placeholder="+7...">
+          </div>
+          <div>
+            <label class="small" for="cCity">Город</label>
+            <input id="cCity" class="field" required placeholder="Казань">
+          </div>
+          <div>
+            <label class="small" for="cStreet">Улица, дом</label>
+            <input id="cStreet" class="field" required placeholder="ул. Примерная, 1">
+          </div>
+          <div>
+            <label class="small" for="cComment">Комментарий</label>
+            <input id="cComment" class="field" placeholder="Подъезд, этаж...">
+          </div>
+          <div>
+            <label class="small" for="cCoupon">Купон</label>
+            <input id="cCoupon" class="field" placeholder="BUTTER10">
+          </div>
+        </div>
+        <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap">
+          <button class="btn btn-primary" type="submit">Подтвердить</button>
+          <button type="button" class="btn btn-ghost" onclick="document.getElementById('checkoutModal').close()">Отмена</button>
+          <button type="button" class="btn btn-ghost" onclick="sendCheckoutToWhatsApp()">Через WhatsApp</button>
+        </div>
+        <div class="small" style="margin-top:6px">После подтверждения менеджер свяжется с вами для оплаты и выбора доставки.</div>
+      </form>
+    </div>
+  </div>
+</dialog>
 
+<!-- COOKIE CONSENT -->
+<div id="cookie" class="cookie" role="dialog" aria-live="polite" style="display:none">
+  <div><b>Cookies</b> — для аналитики и улучшения сервиса. Продолжая пользоваться сайтом, вы соглашаетесь с <a href="/privacy.html">Политикой</a>.</div>
+  <div class="row">
+    <button class="btn btn-primary" onclick="acceptCookie()">Согласен</button>
+    <button class="btn btn-ghost" onclick="hideCookie()">Пока нет</button>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div id="toast" class="toast" style="display:none"></div>
+
+<script>
+  /* ==================== DATA & HELPERS ==================== */
+  const currency = val => new Intl.NumberFormat('ru-RU',{style:'currency',currency:'RUB',maximumFractionDigits:0}).format(val);
+  const qs = (s,root=document)=>root.querySelector(s);
+  const qsa = (s,root=document)=>Array.from(root.querySelectorAll(s));
+
+  // UTM tracking
+  const UTM_KEYS = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'];
+  function captureUTM(){
+    const url = new URL(location.href);
+    const utm = {};
+    UTM_KEYS.forEach(k=>{ const v = url.searchParams.get(k); if(v) utm[k]=v; });
+    if(Object.keys(utm).length){ localStorage.setItem('utm', JSON.stringify(utm)); }
+  }
+  function getUTM(){ try{ return JSON.parse(localStorage.getItem('utm')||'{}'); }catch{return {}} }
+
+  // Promo logic
+  const PROMOS = {
+    'BUTTER10': { type:'percent', value:10, label:'Скидка 10%' },
+    'ECO15': { type:'percent', value:15, only:['butter-eco-825-200'], label:'Эко-ферма −15%' }
+  };
+  let appliedCoupon = localStorage.getItem('coupon') || '';
+
+  // Products
   const PRODUCTS = [
-    {
-      id:'butter-725-180',
-      title:'Сливочное масло 72.5% — 180 г',
-      fat:'72.5',
-      price:149,
-      pack:'180 г · фольга',
-      img:'https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=900&auto=format&fit=crop',
-      desc:'Классический вкус для бутербродов и каш. Идеально на каждый день.',
-      tags:['ГОСТ','Без добавок','Ежедневное']
-    },
-    {
-      id:'butter-725-450',
-      title:'Сливочное масло 72.5% — 450 г',
-      fat:'72.5',
-      price:349,
-      pack:'450 г · брикет',
-      img:'https://images.unsplash.com/photo-1604908176997-4319b6078d6f?q=80&w=900&auto=format&fit=crop',
-      desc:'Удобно для семьи и готовки. Мягкая, кремовая текстура.',
-      tags:['ГОСТ','Семейная упаковка']
-    },
-    {
-      id:'butter-825-200',
-      title:'Сливочное масло 82.5% — 200 г',
-      fat:'82.5',
-      price:219,
-      pack:'200 г · фольга',
-      img:'https://images.unsplash.com/photo-1589308078058-918dc4b00e68?q=80&w=900&auto=format&fit=crop',
-      desc:'Высокая жирность — для выпечки, кремов и соусов. Богатый вкус.',
-      tags:['ГОСТ','Для выпечки','Премиум']
-    },
-    {
-      id:'butter-825-400',
-      title:'Сливочное масло 82.5% — 400 г',
-      fat:'82.5',
-      price:399,
-      pack:'400 г · брикет',
-      img:'https://images.unsplash.com/photo-1563201186-13c88e84b78c?q=80&w=900&auto=format&fit=crop',
-      desc:'Экономия при объёме. Отлично подходит для домашних кулинарных задач.',
-      tags:['ГОСТ','Без добавок','Выгодно']
-    },
-    {
-      id:'ghee-clarified-300',
-      title:'Топлёное масло (Гхи) — 300 г',
-      fat:'99.8',
-      price:459,
-      pack:'300 г · стекло',
-      img:'https://images.unsplash.com/photo-1595941069510-88f9082e32bf?q=80&w=900&auto=format&fit=crop',
-      desc:'Чистый молочный жир, высокие температуры приготовления без дыма.',
-      tags:['Без лактозы','Долгое хранение']
-    },
-    {
-      id:'butter-eco-825-200',
-      title:'Сливочное масло 82.5% — Эко-ферма — 200 г',
-      fat:'82.5',
-      price:269,
-      pack:'200 г · бумажная упаковка',
-      img:'https://images.unsplash.com/photo-1587058667552-c51764702ed0?q=80&w=900&auto=format&fit=crop',
-      desc:'Молоко от сертифицированной фермы. Насыщенный вкус, аромат сливок.',
-      tags:['Эко-ферма','ГОСТ','Премиум']
-    }
+    { id:'butter-725-180', title:'Сливочное масло 72.5% — 180 г', fat:'72.5', price:149, pack:'180 г · фольга', img:'https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=900&auto=format&fit=crop', desc:'Классический вкус для бутербродов и каш. Идеально на каждый день.', tags:['ГОСТ','Без добавок','Ежедневное'] },
+    { id:'butter-725-450', title:'Сливочное масло 72.5% — 450 г', fat:'72.5', price:349, pack:'450 г · брикет', img:'https://images.unsplash.com/photo-1604908176997-4319b6078d6f?q=80&w=900&auto=format&fit=crop', desc:'Удобно для семьи и готовки. Мягкая, кремовая текстура.', tags:['ГОСТ','Семейная упаковка'] },
+    { id:'butter-825-200', title:'Сливочное масло 82.5% — 200 г', fat:'82.5', price:219, pack:'200 г · фольга', img:'https://images.unsplash.com/photo-1589308078058-918dc4b00e68?q=80&w=900&auto=format&fit=crop', desc:'Высокая жирность — для выпечки, кремов и соусов. Богатый вкус.', tags:['ГОСТ','Для выпечки','Премиум'] },
+    { id:'butter-825-400', title:'Сливочное масло 82.5% — 400 г', fat:'82.5', price:399, pack:'400 г · брикет', img:'https://images.unsplash.com/photo-1563201186-13c88e84b78c?q=80&w=900&auto=format&fit=crop', desc:'Экономия при объёме. Отлично подходит для домашних кулинарных задач.', tags:['ГОСТ','Без добавок','Выгодно'] },
+    { id:'ghee-clarified-300', title:'Топлёное масло (Гхи) — 300 г', fat:'99.8', price:459, pack:'300 г · стекло', img:'https://images.unsplash.com/photo-1595941069510-88f9082e32bf?q=80&w=900&auto=format&fit=crop', desc:'Чистый молочный жир, высокие температуры приготовления без дыма.', tags:['Без лактозы','Долгое хранение'] },
+    { id:'butter-eco-825-200', title:'Сливочное масло 82.5% — Эко-ферма — 200 г', fat:'82.5', price:269, pack:'200 г · бумажная упаковка', img:'https://images.unsplash.com/photo-1587058667552-c51764702ed0?q=80&w=900&auto=format&fit=crop', desc:'Молоко от сертифицированной фермы. Насыщенный вкус, аромат сливок.', tags:['Эко-ферма','ГОСТ','Премиум'] }
   ];
 
-  // Render products
+  // Cart store
+  const CART_KEY = 'nm_cart_v1';
+  function loadCart(){ try{ return JSON.parse(localStorage.getItem(CART_KEY)||'[]'); }catch{return []} }
+  function saveCart(items){ localStorage.setItem(CART_KEY, JSON.stringify(items)); }
+  function addToCart(id, qty=1){
+    const cart = loadCart();
+    const item = cart.find(i=>i.id===id);
+    if(item) item.qty += qty; else cart.push({id, qty});
+    saveCart(cart); renderCart(); toast('Добавлено в корзину');
+  }
+  function setQty(id, qty){
+    const cart = loadCart();
+    const item = cart.find(i=>i.id===id);
+    if(!item) return;
+    item.qty = Math.max(1, qty|0);
+    saveCart(cart); renderCart();
+  }
+  function removeFromCart(id){
+    const cart = loadCart().filter(i=>i.id!==id);
+    saveCart(cart); renderCart();
+  }
+  function clearCart(){ saveCart([]); renderCart(); }
+
+  // Pricing with coupon
+  function applyCoupon(){
+    const code = (qs('#coupon').value||'').trim().toUpperCase();
+    const msg = qs('#couponMsg');
+    if(!code){ msg.textContent=''; appliedCoupon=''; localStorage.removeItem('coupon'); renderCart(); renderProducts(); return; }
+    const promo = PROMOS[code];
+    if(!promo){ msg.textContent='Неверный купон'; msg.style.color='var(--danger)'; return; }
+    appliedCoupon = code; localStorage.setItem('coupon', code);
+    msg.textContent = 'Купон применён: ' + promo.label; msg.style.color='var(--success)';
+    renderCart(); renderProducts();
+  }
+  function priceWithPromo(productId, basePrice){
+    if(!appliedCoupon) return {price:basePrice, discount:0};
+    const promo = PROMOS[appliedCoupon];
+    if(!promo) return {price:basePrice, discount:0};
+    if(promo.only && !promo.only.includes(productId)) return {price:basePrice, discount:0};
+    if(promo.type==='percent'){
+      const discount = Math.round(basePrice * promo.value / 100);
+      return {price: Math.max(0, basePrice - discount), discount};
+    }
+    return {price:basePrice, discount:0};
+  }
+
+  // UI state
   const grid = document.getElementById('productGrid');
+  function matchesSearch(p, q){
+    if(!q) return true;
+    q = q.toLowerCase();
+    return p.title.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q) || p.tags.join(' ').toLowerCase().includes(q);
+  }
   function renderProducts(){
     const fat = document.getElementById('filterFat').value;
     const sort = document.getElementById('sortPrice').value;
-    let items = [...PRODUCTS];
+    const q = document.getElementById('search').value.trim();
 
-    if(fat !== 'all'){
-      items = items.filter(p => p.fat === fat);
-    }
+    let items = [...PRODUCTS];
+    if(fat !== 'all'){ items = items.filter(p => p.fat === fat); }
+    if(q){ items = items.filter(p=>matchesSearch(p,q)); }
     if(sort === 'asc'){ items.sort((a,b)=>a.price-b.price); }
     if(sort === 'desc'){ items.sort((a,b)=>b.price-a.price); }
 
@@ -441,28 +570,31 @@
       const el = document.createElement('article');
       el.className = 'card';
       el.setAttribute('role','listitem');
+      const promo = priceWithPromo(p.id, p.price);
+      const hasDisc = promo.discount>0;
       el.innerHTML = `
         <div class="pic"><img src="${p.img}" alt="${p.title}"></div>
         <div class="card-body">
           <div class="tagrow">${p.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
           <h3 style="margin:0">${p.title}</h3>
           <div class="meta">Жирность: ${p.fat}% · Упаковка: ${p.pack}</div>
-          <div class="price"><b>${currency(p.price)}</b> <span class="meta">за упаковку</span></div>
-          <div class="cta-row">
+          <div class="price">
+            ${hasDisc ? `<s class="meta">${currency(p.price)}</s>`:''}
+            <b>${currency(promo.price)}</b>
+            <span class="meta">за упаковку</span>
+          </div>
+          <div class="cta-row" style="display:flex;gap:8px">
             <button class="btn btn-primary" aria-label="Заказать ${p.title}" onclick='openModal("${p.id}")'>Заказать</button>
             <button class="btn btn-ghost" onclick='openModal("${p.id}")'>Подробнее</button>
+            <button class="btn btn-ghost" onclick='addToCart("${p.id}",1)' aria-label="Добавить в корзину">В корзину</button>
           </div>
         </div>
       `;
       grid.appendChild(el);
     });
   }
-  renderProducts();
 
-  document.getElementById('filterFat').addEventListener('change',renderProducts);
-  document.getElementById('sortPrice').addEventListener('change',renderProducts);
-
-  // Modal
+  // Modal product
   const modal = document.getElementById('productModal');
   function openModal(id){
     const p = PRODUCTS.find(x=>x.id===id);
@@ -472,52 +604,235 @@
     document.getElementById('modalMeta').textContent = `Жирность: ${p.fat}% · Упаковка: ${p.pack}`;
     document.getElementById('modalDesc').textContent = p.desc;
     document.getElementById('modalTags').innerHTML = p.tags.map(t=>`<span class="tag">${t}</span>`).join('');
-    document.getElementById('modalPrice').textContent = currency(p.price);
-    document.getElementById('modalPack').textContent = 'за упаковку';
-    document.getElementById('qProduct').value = p.title;
+    const pr = priceWithPromo(p.id, p.price);
+    document.getElementById('modalPrice').textContent = currency(pr.price);
+    document.getElementById('modalPack').textContent = pr.price!==p.price ? 'за упаковку (со скидкой)' : 'за упаковку';
+    document.getElementById('qProduct').value = p.id;
+    document.getElementById('qQty').value = 1;
     modal.showModal();
+    tm('modal_open',{product:id});
+  }
+  function addCurrentToCart(){
+    const id = document.getElementById('qProduct').value;
+    const qty = parseInt(document.getElementById('qQty').value||'1',10);
+    addToCart(id, qty);
+    modal.close();
   }
 
-  // Quick order -> WhatsApp or mailto
-  function quickOrderSubmit(e){
-    e.preventDefault();
-    const name = document.getElementById('qName').value.trim();
-    const phone = document.getElementById('qPhone').value.trim();
-    const qty = document.getElementById('qQty').value;
-    const city = document.getElementById('qAddress').value.trim();
-    const product = document.getElementById('qProduct').value;
+  // Cart rendering
+  function renderCart(){
+    const cart = loadCart();
+    const body = qs('#cartBody');
+    body.innerHTML = '';
+    let total = 0, count = 0, saved = 0;
+    cart.forEach(({id,qty})=>{
+      const p = PRODUCTS.find(x=>x.id===id);
+      if(!p) return;
+      const {price, discount} = priceWithPromo(id, p.price);
+      total += price * qty;
+      saved += discount * qty;
+      count += qty;
+      const row = document.createElement('div');
+      row.className = 'cart-item';
+      row.innerHTML = `
+        <img src="${p.img}" alt="" style="width:48px;height:48px;object-fit:cover;border-radius:8px;border:1px solid var(--line)">
+        <div>
+          <div style="display:flex;justify-content:space-between;gap:6px">
+            <div class="small">${p.title}</div>
+            <div class="small">${currency(price)}</div>
+          </div>
+          <div class="qty" aria-label="Количество">
+            <button class="btn btn-ghost" aria-label="Уменьшить" onclick='setQty("${id}", ${qty-1})'>−</button>
+            <span>${qty}</span>
+            <button class="btn btn-ghost" aria-label="Увеличить" onclick='setQty("${id}", ${qty+1})'>+</button>
+            <button class="btn btn-ghost" aria-label="Удалить" onclick='removeFromCart("${id}")'>Удалить</button>
+          </div>
+        </div>
+        <div class="small muted">${currency(price*qty)}</div>
+      `;
+      body.appendChild(row);
+    });
+    qs('#cartTotal').textContent = currency(total);
+    qs('#cartCount').textContent = count;
+    qs('#cartSavings').textContent = saved>0 ? `Экономия: ${currency(saved)}` : '';
+    if(cart.length===0){
+      body.innerHTML = `<div class="small muted">Пока пусто. Добавьте товары из каталога.</div>`;
+    }
+  }
+  function toggleCart(force){
+    const el = qs('#cart');
+    el.classList[force===false?'remove':force===true?'add':'toggle']('open');
+    if(el.classList.contains('open')) tm('cart_open');
+  }
+  qs('#openCart').addEventListener('click', ()=>toggleCart());
 
-    const text = `Заявка с сайта Nefis Market:%0A%0AТовар: ${encodeURIComponent(product)}%0AКоличество: ${encodeURIComponent(qty)}%0AГород: ${encodeURIComponent(city)}%0AИмя: ${encodeURIComponent(name)}%0AТелефон: ${encodeURIComponent(phone)}`;
-    // Вставь реальный WhatsApp номер в формате 79XXXXXXXXX:
-    const waNumber = '79999999999';
-    const waUrl = `https://wa.me/${waNumber}?text=${text}`;
-    try{ window.open(waUrl,'_blank'); }
-    catch{ window.location.href = `mailto:sales@nefis.market?subject=Заявка с сайта&body=${text}`; }
-    modal.close();
+  // Checkout
+  function openCheckout(){
+    const cart = loadCart();
+    if(cart.length===0){ toast('Корзина пуста'); return; }
+    const list = qs('#checkoutItems');
+    list.innerHTML='';
+    let total=0, saved=0;
+    cart.forEach(({id,qty})=>{
+      const p = PRODUCTS.find(x=>x.id===id);
+      const {price, discount}=priceWithPromo(id, p.price);
+      total += price*qty; saved += discount*qty;
+      const div = document.createElement('div');
+      div.className='cart-item';
+      div.innerHTML = `
+        <img src="${p.img}" alt="" style="width:48px;height:48px;object-fit:cover;border-radius:8px;border:1px solid var(--line)">
+        <div class="small">${p.title}</div>
+        <div class="small">${qty} × ${currency(price)}</div>
+      `;
+      list.appendChild(div);
+    });
+    qs('#checkoutTotal').textContent = currency(total);
+    qs('#checkoutSavings').textContent = saved>0 ? `Экономия: ${currency(saved)}` : '';
+    toggleCart(false);
+    document.getElementById('checkoutModal').showModal();
+    tm('checkout_open');
+  }
+  async function submitCheckout(e){
+    e.preventDefault();
+    const name = (qs('#cName').value||'').trim();
+    const phone = (qs('#cPhone').value||'').trim();
+    const city = (qs('#cCity').value||'').trim();
+    const street = (qs('#cStreet').value||'').trim();
+    const comment = (qs('#cComment').value||'').trim();
+    const coupon = (qs('#cCoupon').value||appliedCoupon||'').trim().toUpperCase();
+    if(!name || !phone || !city || !street){
+      toast('Заполните обязательные поля'); return false;
+    }
+    // Отправка через mock API (замени /api/order или удали)
+    const payload = {
+      name, phone, city, street, comment, coupon,
+      items: loadCart(), utm: getUTM()
+    };
+    try{
+      // Замените эндпоинт при подключении бэкенда:
+      await fetch('/api/order', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload) });
+    }catch(e){}
+    tm('lead_submit',{from:'checkout'});
+    toast('Заявка отправлена. Мы свяжемся с вами.');
+    document.getElementById('checkoutModal').close();
     return false;
   }
+  function sendCheckoutToWhatsApp(){
+    const name = (qs('#cName').value||'').trim();
+    const phone = (qs('#cPhone').value||'').trim();
+    const city = (qs('#cCity').value||'').trim();
+    const street = (qs('#cStreet').value||'').trim();
+    const comment = (qs('#cComment').value||'').trim();
+    const coupon = (qs('#cCoupon').value||appliedCoupon||'').trim().toUpperCase();
+    const lines = [];
+    lines.push('Заказ из корзины:');
+    loadCart().forEach(({id,qty})=>{
+      const p = PRODUCTS.find(x=>x.id===id);
+      const {price}=priceWithPromo(id, p.price);
+      lines.push(`• ${p.title} × ${qty} = ${currency(price*qty)}`);
+    });
+    lines.push(`Имя: ${name}`); lines.push(`Телефон: ${phone}`);
+    lines.push(`Адрес: ${city}, ${street}`); if(comment) lines.push(`Комментарий: ${comment}`);
+    if(coupon) lines.push(`Купон: ${coupon}`);
+    const text = encodeURIComponent(lines.join('\n'));
+    const waNumber = '79999999999'; // ЗАМЕНИ на реальный номер 79XXXXXXXXX
+    window.open(`https://wa.me/${waNumber}?text=${text}`,'_blank');
+    tm('click_whatsapp',{from:'checkout'});
+  }
 
+  // Forms -> WhatsApp fallback
+  function quickOrderSubmit(e){
+    e.preventDefault();
+    const name = qs('#qName').value.trim();
+    const phone = qs('#qPhone').value.trim();
+    const qty = qs('#qQty').value;
+    const city = qs('#qAddress').value.trim();
+    const id = qs('#qProduct').value;
+    const p = PRODUCTS.find(x=>x.id===id);
+    const text = `Заявка: ${p?.title||id}%0AКоличество: ${encodeURIComponent(qty)}%0AГород: ${encodeURIComponent(city)}%0AИмя: ${encodeURIComponent(name)}%0AТелефон: ${encodeURIComponent(phone)}`;
+    const waNumber = '79999999999';
+    const waUrl = `https://wa.me/${waNumber}?text=${text}`;
+    try{ window.open(waUrl,'_blank'); }catch{
+      window.location.href = `mailto:sales@nefis.market?subject=Заявка&body=${text}`;
+    }
+    modal.close(); tm('lead_submit',{from:'quick_order', product:id});
+    return false;
+  }
   function openWhatsApp(){
-    const fio = (document.getElementById('fio').value||'').trim();
-    const phone = (document.getElementById('phone').value||'').trim();
-    const msg = (document.getElementById('message').value||'').trim();
+    const fio = (qs('#fio').value||'').trim();
+    const phone = (qs('#phone').value||'').trim();
+    const msg = (qs('#message').value||'').trim();
     const text = `Здравствуйте! %0AИмя: ${encodeURIComponent(fio)}%0AТелефон: ${encodeURIComponent(phone)}%0AСообщение: ${encodeURIComponent(msg||'Хочу оформить заказ')}`;
     const waNumber = '79999999999';
     window.open(`https://wa.me/${waNumber}?text=${text}`,'_blank');
+    tm('click_whatsapp',{from:'main_form'});
+  }
+  document.getElementById('orderForm').addEventListener('submit', (e)=>{ e.preventDefault(); openWhatsApp(); });
+
+  function scrollToId(id){ document.getElementById(id)?.scrollIntoView({behavior:'smooth',block:'start'}); }
+
+  // Recipes modal (demo)
+  function openRecipe(key){
+    const map = {
+      croissant: 'Мука в/с — 500 г, масло 82.5% — 250 г, молоко — 250 мл, дрожжи — 7 г, сахар — 50 г, соль — 10 г.',
+      hollandaise: 'Желтки — 3, гхи — 120 г, лимонный сок — 1 ст.л., соль, перец. Томить на водяной бане.',
+      shortbread: 'Масло 72.5% — 150 г, сахар — 100 г, мука — 250 г, соль, ваниль. Выпекать 180°C ~12–15 мин.'
+    };
+    alert(map[key]||'Рецепт скоро появится.');
   }
 
-  document.getElementById('orderForm').addEventListener('submit', (e)=>{
-    e.preventDefault();
-    openWhatsApp();
-  });
+  // Telemetry (offline-friendly via service worker route /__telemetry)
+  const tm = (type, payload={}) => {
+    try { fetch('/__telemetry', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({ type, payload }) }); } catch {}
+  };
 
-  function scrollToId(id){
-    document.getElementById(id)?.scrollIntoView({behavior:'smooth',block:'start'});
+  // Toast
+  function toast(text){
+    const el = qs('#toast'); el.textContent=text; el.style.display='block';
+    setTimeout(()=>{ el.style.display='none'; }, 2200);
   }
 
+  // Cookie consent
+  function initCookie(){
+    if(localStorage.getItem('cookie_ok')) return;
+    qs('#cookie').style.display='block';
+  }
+  function acceptCookie(){ localStorage.setItem('cookie_ok','1'); hideCookie(); }
+  function hideCookie(){ qs('#cookie').style.display='none'; }
+
+  // Promo of the day
+  function initPromo(){
+    const d = new Date(); const day = d.getDay(); // 0..6
+    const promo = day===2 ? 'ECO15' : 'BUTTER10'; // вторник — -15% на эко
+    qs('#promoToday').textContent = promo;
+  }
+
+  // SW registration
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', async () => {
+      try {
+        const reg = await navigator.serviceWorker.register('/sw.js', { scope: '/' });
+        if ('periodicSync' in reg) {
+          try { await reg.periodicSync.register('nm-telemetry-flush', { minInterval: 60 * 60 * 1000 }); } catch {}
+        }
+      } catch (e) { console.warn('SW reg failed', e); }
+    });
+  }
+
+  // INIT
   document.getElementById('year').textContent = new Date().getFullYear();
+  captureUTM();
+  renderProducts();
+  renderCart();
+  initPromo();
+  initCookie();
 
-  // Accessibility: close modal on Esc handled by dialog natively. Clicking outside closes via <dialog> backdrop if desired.
+  // Search & filters
+  qs('#filterFat').addEventListener('change',renderProducts);
+  qs('#sortPrice').addEventListener('change',renderProducts);
+  qs('#search').addEventListener('input',()=>{ renderProducts(); });
+
+  // Accessibility: Esc closes dialog (native). Focus styles rely on browser defaults via outline.
 </script>
 
 <!-- Schema.org -->
@@ -526,9 +841,9 @@
   "@context":"https://schema.org",
   "@type":"Organization",
   "name":"Nefis Market",
-  "url":"https://fastguide222-arch.github.io/NefisMarket/",
-  "logo":"https://fastguide222-arch.github.io/NefisMarket/logo.png",
-  "sameAs": []
+  "url":"https://your-domain.tld/",
+  "logo":"https://your-domain.tld/logo.png",
+  "sameAs":[]
 }
 </script>
 <script type="application/ld+json">
